@@ -41,3 +41,15 @@
 ## Update parent 26 Nov ~15:52 WIB
 
 Repo BERHASIL dibuat setelah rate limit GitHub reda (~15:44 WIB). Repo: https://github.com/h05meigames/makefun-worst-pizza-topping — HEAD remote = 4671a494229c93591af5e65348ce727fc08ac687.
+
+## Revisi v3 (26 Nov ~15:55 WIB)
+
+- **Cacat v2 yang diperbaiki:** ketukan tengah "the caffeine didn't" adalah negasi — hanya bilang apa yang tidak dilakukan kafein dan meminjam kata kerja "gave up" dari klausa sebelumnya; negasi adalah ketukan pukul terlemah dan tidak memberi citra. Kata "just" sebelum "filed" juga penahan (hedge) yang melembutkan punchline.
+- **Perbaikan:** kafein diberi kata kerja afirmatif dalam register kerja yang sama dengan punchline — "clocked in" — dan "just" dibuang. Ketiga ketukan kini satu metafora kerja utuh: ikan berhenti kerja (gave up), kafein masuk kerja (clocked in), perut lembur (filed for overtime).
+- **Baris final v3 (136 karakter):**
+
+> New pizza topping: anchovies marinated in energy drink — the fish gave up, the caffeine clocked in, and your stomach filed for overtime.
+
+- **Commit:** `1fce2167d1d8d40d416971268531d4c941372b38` — "v3: replace negated middle beat with 'clocked in', drop filler 'just' (136 chars)", sudah push ke origin main.
+- **Verifikasi lokal v3:** `node main.ts` tanpa error; `/output/entry.txt` persis 1 baris + newline, 136 karakter (≤200) — LOLOS gate.
+- **Status:** BELUM disubmit (submit oleh parent). README diperbarui ke baris v3; referral tetap HANYA https://make.fun/r/0ene8b3q.
