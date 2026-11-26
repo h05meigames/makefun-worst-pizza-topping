@@ -8,9 +8,9 @@ One funny line, under 200 characters, pitching the worst pizza topping imaginabl
 
 ## The line
 
-> New pizza topping: anchovies marinated in energy drink — the fish gave up, the caffeine didn't, and your stomach just filed for overtime.
+> New pizza topping: anchovies marinated in energy drink — the fish gave up, the caffeine clocked in, and your stomach filed for overtime.
 
-**137 characters** (limit: 200).
+**136 characters** (limit: 200).
 
 ## How to run
 
